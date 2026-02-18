@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="library_management_system" id="5EE26EFC-36D3-EAE6-74FA-48D5F14747ED" version="3.5">
+<createdBy>edgar</createdBy>
+<createdTime>2026-02-13 15:52:52 UTC</createdTime>
+<ownerDesignName>pl_sql_table</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>5EE26EFC-36D3-EAE6-74FA-48D5F14747ED</designId>
+</OSDM_Design>
